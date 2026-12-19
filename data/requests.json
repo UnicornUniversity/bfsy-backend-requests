@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a1",
+    "ownerId": "alice",
+    "status": "open",
+    "title": "Prepare report",
+    "description": "Prepare the weekly delivery report and summarize outstanding tasks."
+  },
+  {
+    "id": "a2",
+    "ownerId": "alice",
+    "status": "closed",
+    "title": "Confirm order",
+    "description": "Order confirmation received and archived in the project folder."
+  },
+  {
+    "id": "b1",
+    "ownerId": "bob",
+    "status": "open",
+    "title": "Review invoice",
+    "description": "Check the invoice amount and confirm the billing details."
+  },
+  {
+    "id": "v1",
+    "ownerId": "viewer",
+    "status": "closed",
+    "title": "Read summary",
+    "description": "Read-only example: review the summary of completed requests."
+  },
+  {
+    "id": "a3",
+    "ownerId": "alice",
+    "status": "open",
+    "title": "Replace meeting room monitor",
+    "description": "The screen in room 201 flickers during presentations."
+  },
+  {
+    "id": "a4",
+    "ownerId": "alice",
+    "status": "open",
+    "title": "Request repository access",
+    "description": ""
+  },
+  {
+    "id": "a5",
+    "ownerId": "alice",
+    "status": "closed",
+    "title": "Install development tools",
+    "description": "Node.js and the editor are ready for the project."
+  },
+  {
+    "id": "b2",
+    "ownerId": "bob",
+    "status": "closed",
+    "title": "Repair office headset",
+    "description": "The microphone has been replaced and tested."
+  },
+  {
+    "id": "b3",
+    "ownerId": "bob",
+    "status": "open",
+    "title": "Arrange project consultation",
+    "description": "Discuss the proposed API and data model with the team."
+  },
+  {
+    "id": "b4",
+    "ownerId": "bob",
+    "status": "open",
+    "title": "Update onboarding guide",
+    "description": ""
+  },
+  {
+    "id": "v2",
+    "ownerId": "viewer",
+    "status": "open",
+    "title": "Review equipment list",
+    "description": "Check the available equipment before the next training session."
+  },
+  {
+    "id": "v3",
+    "ownerId": "viewer",
+    "status": "closed",
+    "title": "Read project handover",
+    "description": "The handover document is complete and available for review."
+  }
+]

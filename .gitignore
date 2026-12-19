@@ -1,0 +1,6 @@
+node_modules/
+data/runtime/
+coverage/
+.DS_Store
+.env
+.env.*

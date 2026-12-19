@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alice-sample",
+    "ownerId": "alice",
+    "status": "all",
+    "state": "completed",
+    "reads": 0,
+    "csv": "id,status,title\na1,open,Prepare report\na2,closed,Confirm order\n"
+  },
+  {
+    "id": "bob-sample",
+    "ownerId": "bob",
+    "status": "all",
+    "state": "completed",
+    "reads": 0,
+    "csv": "id,status,title\nb1,open,Review invoice\n"
+  },
+  {
+    "id": "viewer-sample",
+    "ownerId": "viewer",
+    "status": "all",
+    "state": "completed",
+    "reads": 0,
+    "csv": "id,status,title\nv1,closed,Read summary\n"
+  }
+]

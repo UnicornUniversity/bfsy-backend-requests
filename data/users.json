@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alice",
+    "username": "alice",
+    "name": "Alice",
+    "role": "editor",
+    "salt": "classroom-alice",
+    "passwordHash": "a1c368cd8bbdc1244c387f37704a35e430a542db7644f0d7e3ab4380d063391f"
+  },
+  {
+    "id": "bob",
+    "username": "bob",
+    "name": "Bob",
+    "role": "editor",
+    "salt": "classroom-bob",
+    "passwordHash": "ca27b826e63c07b45acb89a7b3ffce4a916c20f29dcf29974406a9e2d0b91d27"
+  },
+  {
+    "id": "viewer",
+    "username": "viewer",
+    "name": "Viewer",
+    "role": "viewer",
+    "salt": "classroom-viewer",
+    "passwordHash": "c505894b9e4732965e559d8f23d166027b1eaa24d34755a9d20e2cf765ef140b"
+  }
+]
